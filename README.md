@@ -15,7 +15,7 @@ You need only [Docker Desktop](https://www.docker.com/products/docker-desktop/) 
 and Git. No .NET SDK, no configuration files.
 
 ```bash
-git clone https://github.com/Noveltechnologies/stockflow.git
+git clone https://github.com/udaykiran81066/stockflow.git
 cd stockflow
 docker compose up --build
 ```

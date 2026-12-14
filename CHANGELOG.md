@@ -25,7 +25,7 @@ First release: the StockFlow MVP as defined by the requirements specification v1
 ### Try it
 
 ```bash
-git clone https://github.com/Noveltechnologies/stockflow.git && cd stockflow
+git clone https://github.com/udaykiran81066/stockflow.git && cd stockflow
 docker compose up --build        # then open http://localhost:8080
 ```
 
